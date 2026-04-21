@@ -684,6 +684,9 @@ struct Args {
     /// Can be used for capturing tools
     #[arg(long)]
     window: bool,
+    /// Dispatch to an async compute queue instead of a default (graphics) queue.
+    #[arg(long)]
+    compute_queue: bool,
     /// How often to repeat the script
     ///
     /// When `window` is enabled, this defaults to zero, meaning infinite frames.
